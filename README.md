@@ -1,4 +1,3 @@
-```markdown
 > 💡 本项目由1%灵感+99%token完成  
 > 📦 最新版本下载：[Skill Hub v1.9.3 Release](https://github.com/CMFTman/SkillHub/releases/tag/v1.9.3)
 
@@ -38,7 +37,6 @@ Skill Hub 是一款轻量级的 Windows 本地工具，可递归查找本机中�
 | `Ctrl + K` | 打开全局搜索 |
 | `Alt + ↑` | 返回上一级目录 |
 
----
 
 ## 🛠️ 从源码构建与运行
 
