@@ -1,0 +1,24 @@
+# .NET and IDE output
+[Bb]in/
+[Oo]bj/
+.vs/
+.idea/
+*.user
+*.suo
+*.pdb
+TestResults/
+
+# Local runtime data, logs and installer output
+*.db
+*.db-*
+*.sqlite*
+*.log
+*.exe
+*.zip
+build-*/
+outputs/
+.env
+.env.*
+*.pfx
+*.p12
+*.key

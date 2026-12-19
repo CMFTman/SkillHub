@@ -1,0 +1,11 @@
+global using System;
+global using System.IO;
+global using System.Linq;
+global using System.Collections.Generic;
+global using System.Threading.Tasks;
+global using System.Text;
+global using System.Text.RegularExpressions;
+global using System.Windows;
+global using System.Windows.Controls;
+global using System.Windows.Media;
+global using Forms = System.Windows.Forms;

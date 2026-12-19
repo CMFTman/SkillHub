@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+<PropertyGroup><Version>1.9.3</Version><ApplicationIcon>SkillHub.ico</ApplicationIcon><OutputType>WinExe</OutputType><TargetFramework>net10.0-windows</TargetFramework><UseWPF>true</UseWPF><UseWindowsForms>true</UseWindowsForms><DefaultItemExcludes>$(DefaultItemExcludes);tests/**;pack/**</DefaultItemExcludes></PropertyGroup>
+<ItemGroup><Resource Include="SkillHub.png" /></ItemGroup><ItemGroup><Reference Include="Markdig.Signed"><HintPath>lib/Markdig.Signed.dll</HintPath><Private>true</Private></Reference><None Update="lib/*-LICENSE.txt" CopyToOutputDirectory="PreserveNewest" /></ItemGroup></Project>
+
+
+
+
+
+
+
+
+
