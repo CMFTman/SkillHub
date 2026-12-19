@@ -108,4 +108,3 @@ dotnet tests/bin/Release/net10.0-windows/Tests.dll --bench
 
 - [Markdig.Signed 1.3.2](https://github.com/xoofx/markdig) — 随源码提供，遵循 [BSD 许可](lib/Markdig-LICENSE.txt)。
 - [FluentWpfCore 滚动组件](https://github.com/TwilightLemon/FluentWpfCore/tree/0ddac19b1033174bdf7d88d692038298b8c7032a) — 已针对本项目适配，遵循 [MIT 许可](lib/FluentWpfCore-LICENSE.txt)。
-```
